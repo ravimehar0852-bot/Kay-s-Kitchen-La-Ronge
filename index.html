@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kay's Kitchen La Ronge</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" data-page="home">
+        <span class="logo-icon">🥐</span>
+        <span class="logo-text">Kay's Kitchen</span>
+        <span class="logo-sub">La Ronge</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+        <li><a href="#menu" class="nav-link" data-page="menu">Menu</a></li>
+        <li><a href="#about" class="nav-link" data-page="about">About</a></li>
+        <li><a href="#gallery" class="nav-link" data-page="gallery">Gallery</a></li>
+        <li><a href="#contact" class="nav-link" data-page="contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== PAGE: HOME ========== -->
+  <section class="page" id="home">
+    <div class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <p class="hero-tagline">Fresh Baked with Love</p>
+        <h1 class="hero-title">Kay's<br /><em>Kitchen</em></h1>
+        <p class="hero-location"><i class="fas fa-map-marker-alt"></i> La Ronge, Saskatchewan</p>
+        <p class="hero-desc">Handcrafted pastries, cakes & comfort food made from scratch every morning. Rated 4.9 ⭐ by our community.</p>
+        <div class="hero-btns">
+          <a href="#menu" class="btn btn-primary">View Our Menu</a>
+          <a href="#contact" class="btn btn-outline">Find Us</a>
+        </div>
+      </div>
+      <div class="hero-badges">
+        <div class="badge"><span class="badge-num">4.9</span><span class="badge-label">⭐ Rating</span></div>
+        <div class="badge"><span class="badge-num">17+</span><span class="badge-label">Reviews</span></div>
+        <div class="badge"><span class="badge-num">100%</span><span class="badge-label">Fresh Daily</span></div>
+      </div>
+    </div>
+
+    <div class="features-strip">
+      <div class="feature"><i class="fas fa-bread-slice"></i><span>Baked Fresh Daily</span></div>
+      <div class="feature"><i class="fas fa-heart"></i><span>Made with Love</span></div>
+      <div class="feature"><i class="fas fa-leaf"></i><span>Local Ingredients</span></div>
+      <div class="feature"><i class="fas fa-star"></i><span>Top Rated in La Ronge</span></div>
+    </div>
+
+    <div class="specials-section">
+      <div class="section-header">
+        <h2>Today's Specials</h2>
+        <p>Fresh out of the oven and ready for you</p>
+      </div>
+      <div class="specials-grid">
+        <div class="special-card">
+          <div class="special-emoji">🎂</div>
+          <h3>Custom Cakes</h3>
+          <p>Celebration cakes crafted to your vision — birthdays, weddings & every special moment.</p>
+          <a href="#menu" class="card-link">Order Now →</a>
+        </div>
+        <div class="special-card featured">
+          <div class="special-badge">Fan Favourite</div>
+          <div class="special-emoji">🥐</div>
+          <h3>Butter Croissants</h3>
+          <p>Flaky, golden layers of perfection — our most requested morning treat.</p>
+          <a href="#menu" class="card-link">Order Now →</a>
+        </div>
+        <div class="special-card">
+          <div class="special-emoji">🍰</div>
+          <h3>Cheesecake Slices</h3>
+          <p>Creamy, rich, and perfectly set — a slice of heaven in every bite.</p>
+          <a href="#menu" class="card-link">Order Now →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-strip">
+      <div class="testimonial">
+        <p>"The best bakery in northern Saskatchewan. Kay's cakes are absolutely divine!"</p>
+        <span>— Happy Customer ⭐⭐⭐⭐⭐</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PAGE: MENU ========== -->
+  <section class="page hidden" id="menu">
+    <div class="page-hero page-hero--menu">
+      <h1>Our Menu</h1>
+      <p>Baked fresh every morning with love and quality ingredients</p>
+    </div>
+
+    <div class="menu-container">
+      <div class="menu-tabs">
+        <button class="menu-tab active" data-category="all">All Items</button>
+        <button class="menu-tab" data-category="pastries">Pastries</button>
+        <button class="menu-tab" data-category="cakes">Cakes</button>
+        <button class="menu-tab" data-category="breads">Breads</button>
+        <button class="menu-tab" data-category="drinks">Drinks</button>
+      </div>
+
+      <div class="menu-grid" id="menu-grid">
+
+        <div class="menu-card" data-category="pastries">
+          <div class="menu-emoji">🥐</div>
+          <div class="menu-info">
+            <h3>Butter Croissant</h3>
+            <p>Classic French-style, layered and golden</p>
+            <span class="menu-price">$4.50</span>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pastries">
+          <div class="menu-emoji">🥧</div>
+          <div class="menu-info">
+            <h3>Fruit Danish</h3>
+            <p>Flaky pastry with seasonal fruit filling</p>
+            <span class="menu-price">$5.00</span>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pastries">
+          <div class="menu-emoji">🧁</div>
+          <div class="menu-info">
+            <h3>Gourmet Muffin</h3>
+            <p>Blueberry, chocolate chip or bran</p>
+            <span class="menu-price">$3.75</span>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="pastries">
+          <div class="menu-emoji">🍩</div>
+          <div class="menu-info">
+            <h3>Glazed Donut</h3>
+            <p>Soft, pillowy and perfectly sweet</p>
+            <span class="menu-price">$3.00</span>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="cakes">
+          <div class="menu-emoji">🎂</div>
+          <div class="menu-info">
+            <h3>Custom Birthday Cake</h3>
+            <p>Personalized to your style and flavour</p>
+            <span class="menu-price">From $60</span>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="cakes">
+          <div class="menu-emoji">🍰</div>
+          <div class="menu-info">
+            <h3>New York Cheesecake</h3>
+            <p>Creamy classic with graham crust</p>
+            <span class="menu-price">$7.00 / slice</span>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="cakes">
+          <div class="menu-emoji">🍫</div>
+          <div class="menu-info">
+            <h3>Chocolate Fudge Cake</h3>
+            <p>Rich, decadent layers of chocolate heaven</p>
+            <span class="menu-price">$55 whole</span>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="cakes">
+          <div class="menu-emoji">🎀</div>
+          <div class="menu-info">
+            <h3>Wedding Cake</h3>
+            <p>Elegant tiered cakes for your special day</p>
+            <span class="menu-price">Quote on request</span>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="breads">
+          <div class="menu-emoji">🍞</div>
+          <div class="menu-info">
+            <h3>Sourdough Loaf</h3>
+            <p>Tangy, chewy crust with open crumb</p>
+            <span class="menu-price">$10.00</span>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="breads">
+          <div class="menu-emoji">🥖</div>
+          <div class="menu-info">
+            <h3>French Baguette</h3>
+            <p>Crispy outside, airy inside, classic</p>
+            <span class="menu-price">$5.50</span>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="breads">
+          <div class="menu-emoji">🫓</div>
+          <div class="menu-info">
+            <h3>Cinnamon Raisin Loaf</h3>
+            <p>Sweet, fragrant, perfect toasted</p>
+            <span class="menu-price">$9.00</span>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="drinks">
+          <div class="menu-emoji">☕</div>
+          <div class="menu-info">
+            <h3>Artisan Coffee</h3>
+            <p>Espresso, latte, cappuccino & more</p>
+            <span class="menu-price">From $3.50</span>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="drinks">
+          <div class="menu-emoji">🍵</div>
+          <div class="menu-info">
+            <h3>Loose Leaf Tea</h3>
+            <p>Curated selection of premium teas</p>
+            <span class="menu-price">$3.00</span>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="drinks">
+          <div class="menu-emoji">🥛</div>
+          <div class="menu-info">
+            <h3>Hot Chocolate</h3>
+            <p>Rich, velvety, topped with cream</p>
+            <span class="menu-price">$4.00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-note">
+        <i class="fas fa-phone"></i>
+        <p>Custom orders & large quantities? <a href="#contact">Contact us</a> or WhatsApp us directly!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PAGE: ABOUT ========== -->
+  <section class="page hidden" id="about">
+    <div class="page-hero page-hero--about">
+      <h1>About Kay's Kitchen</h1>
+      <p>Where every bite tells a story of passion and tradition</p>
+    </div>
+
+    <div class="about-container">
+      <div class="about-story">
+        <div class="about-text">
+          <span class="about-label">Our Story</span>
+          <h2>Baking with heart<br />since day one</h2>
+          <p>Kay's Kitchen was born from a simple belief: food made with love tastes better. Nestled in the heart of La Ronge, Saskatchewan, we've been serving our community with handcrafted baked goods that bring comfort, joy, and a little sweetness to every day.</p>
+          <p>From early morning croissants to custom celebration cakes, every item that leaves our kitchen is made from scratch using quality ingredients and time-honored recipes passed down and perfected over the years.</p>
+          <p>Our 4.9-star rating isn't just a number — it's the voice of our community telling us we're doing something right. We're proud to be La Ronge's favourite bakery.</p>
+        </div>
+        <div class="about-visual">
+          <div class="about-img-frame">
+            <div class="about-img-placeholder">
+              <span>🏡</span>
+              <p>Kay's Kitchen</p>
+              <small>La Ronge, SK</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="values-section">
+        <h2>What We Stand For</h2>
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon">🌾</div>
+            <h3>Quality Ingredients</h3>
+            <p>We source the best flour, butter, and seasonal produce to ensure every bite is exceptional.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">❤️</div>
+            <h3>Made with Love</h3>
+            <p>Every loaf, cake, and pastry is handcrafted with care and attention to detail.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">🏘️</div>
+            <h3>Community First</h3>
+            <p>La Ronge is home. We're proud to serve our neighbours and be part of this beautiful community.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">✨</div>
+            <h3>Fresh Daily</h3>
+            <p>Nothing sits overnight. Everything you taste was baked fresh that very morning.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-bar">
+        <div class="stat"><span class="stat-num">4.9</span><span class="stat-label">Star Rating</span></div>
+        <div class="stat"><span class="stat-num">17+</span><span class="stat-label">Glowing Reviews</span></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Scratch Made</span></div>
+        <div class="stat"><span class="stat-num">Daily</span><span class="stat-label">Fresh Baked</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PAGE: GALLERY ========== -->
+  <section class="page hidden" id="gallery">
+    <div class="page-hero page-hero--gallery">
+      <h1>Our Gallery</h1>
+      <p>A peek into our kitchen — where the magic happens</p>
+    </div>
+
+    <div class="gallery-container">
+      <div class="gallery-filter">
+        <button class="gal-btn active" data-filter="all">All</button>
+        <button class="gal-btn" data-filter="cakes">Cakes</button>
+        <button class="gal-btn" data-filter="pastries">Pastries</button>
+        <button class="gal-btn" data-filter="breads">Breads</button>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gal-item" data-filter="cakes">
+          <div class="gal-thumb gal-1"><div class="gal-overlay"><span>🎂 Birthday Cake</span></div></div>
+        </div>
+        <div class="gal-item" data-filter="pastries">
+          <div class="gal-thumb gal-2"><div class="gal-overlay"><span>🥐 Croissants</span></div></div>
+        </div>
+        <div class="gal-item gal-wide" data-filter="cakes">
+          <div class="gal-thumb gal-3"><div class="gal-overlay"><span>🍰 Cheesecake</span></div></div>
+        </div>
+        <div class="gal-item" data-filter="breads">
+          <div class="gal-thumb gal-4"><div class="gal-overlay"><span>🍞 Sourdough</span></div></div>
+        </div>
+        <div class="gal-item" data-filter="cakes">
+          <div class="gal-thumb gal-5"><div class="gal-overlay"><span>🎀 Wedding Cake</span></div></div>
+        </div>
+        <div class="gal-item gal-tall" data-filter="pastries">
+          <div class="gal-thumb gal-6"><div class="gal-overlay"><span>🧁 Cupcakes</span></div></div>
+        </div>
+        <div class="gal-item" data-filter="breads">
+          <div class="gal-thumb gal-7"><div class="gal-overlay"><span>🥖 Baguettes</span></div></div>
+        </div>
+        <div class="gal-item" data-filter="pastries">
+          <div class="gal-thumb gal-8"><div class="gal-overlay"><span>🍩 Donuts</span></div></div>
+        </div>
+        <div class="gal-item" data-filter="cakes">
+          <div class="gal-thumb gal-9"><div class="gal-overlay"><span>🍫 Chocolate Cake</span></div></div>
+        </div>
+        <div class="gal-item" data-filter="breads">
+          <div class="gal-thumb gal-10"><div class="gal-overlay"><span>🫓 Cinnamon Loaf</span></div></div>
+        </div>
+        <div class="gal-item" data-filter="pastries">
+          <div class="gal-thumb gal-11"><div class="gal-overlay"><span>🥧 Fruit Danish</span></div></div>
+        </div>
+        <div class="gal-item gal-wide" data-filter="cakes">
+          <div class="gal-thumb gal-12"><div class="gal-overlay"><span>🎂 Custom Celebration</span></div></div>
+        </div>
+      </div>
+
+      <div class="gallery-cta">
+        <p>Want to see more? Follow us & tag <strong>#KaysKitchenLaRonge</strong> in your photos!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PAGE: CONTACT ========== -->
+  <section class="page hidden" id="contact">
+    <div class="page-hero page-hero--contact">
+      <h1>Get in Touch</h1>
+      <p>We'd love to hear from you — orders, questions or just to say hi!</p>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <h2>Find Us</h2>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Location</h4>
+              <p>La Ronge, Saskatchewan, Canada</p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <h4>WhatsApp / Phone</h4>
+              <p><a href="https://wa.me/16476437530" target="_blank">+1 (647) 643-7530</a></p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Hours</h4>
+              <p>Mon–Fri: 7am – 6pm<br />Sat–Sun: 8am – 4pm</p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-star"></i></div>
+            <div>
+              <h4>Rating</h4>
+              <p>4.9 ⭐ — 17+ Reviews<br />La Ronge's Favourite Bakery</p>
+            </div>
+          </div>
+
+          <div class="whatsapp-direct">
+            <a href="https://wa.me/16476437530?text=Hi%20Kay's%20Kitchen!%20I'd%20like%20to%20place%20an%20order." target="_blank" class="btn-whatsapp-big">
+              <i class="fab fa-whatsapp"></i> Chat with Us on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <h2>Send a Message</h2>
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Jane Smith" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="jane@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject">
+                <option value="">Select a topic...</option>
+                <option>Custom Cake Order</option>
+                <option>Wedding / Event Order</option>
+                <option>General Inquiry</option>
+                <option>Feedback</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Tell us what you need..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message <i class="fas fa-paper-plane"></i></button>
+          </form>
+          <div class="form-success hidden" id="form-success">
+            <span>🎉</span>
+            <h3>Message Sent!</h3>
+            <p>We'll get back to you very soon. For faster replies, WhatsApp us!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">🥐 Kay's Kitchen La Ronge</span>
+        <p>Baked fresh, served with love.<br />La Ronge, Saskatchewan.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-contact">
+        <a href="https://wa.me/16476437530" target="_blank"><i class="fab fa-whatsapp"></i> +1 (647) 643-7530</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Kay's Kitchen La Ronge. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ========== WHATSAPP FLOATING BUTTON ========== -->
+  <!-- 
+    ✅ INSERT THIS BLOCK just before </body> — this is the WhatsApp floating button.
+    It always appears on every page, bottom-right corner.
+    Change the number in href to your WhatsApp number: +16476437530
+  -->
+  <a 
+    href="https://wa.me/16476437530?text=Hi%20Kay's%20Kitchen!%20I'd%20like%20to%20know%20more." 
+    class="whatsapp-float" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    aria-label="Chat with us on WhatsApp"
+    id="whatsapp-float"
+  >
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip">Chat with us!</span>
+  </a>
+  <!-- ========== END WHATSAPP BUTTON ========== -->
+
+  <script src="script.js"></script>
+</body>
+</html>
